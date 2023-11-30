@@ -1,23 +1,23 @@
 Za prevajanje kode, uvozite priloženo .zip datoteko v Arduino in dodajte knjižnico SevSeg. Dodajte tudi knjižnico Adafruit SSD1306, ki dodaja tudi Wire in Adafruit GFX.
 
-Postavitev:
-Skener kartic:
+Postavitev:<br>
+Skener kartic:<br>
 
-Rdeča: 5V
-Črna: GND
-Digitalno:
-Zelena: 2
-Bela: 3
-Zaslon:
+Rdeča: 5V<br>
+Črna: GND<br>
+Digitalno:<br>
+Zelena: 2<br>
+Bela: 3<br>
+Zaslon:<br>
 
-GND: GND
-VCC: 5V ali 3,6V (enačbno)
-Digitalno:
-SCL: 4
-SDA: 6
-RES: 5
-DC: 7
-Releji:
+GND: GND<br>
+VCC: 5V ali 3,6V (enačbno)<br>
+Digitalno:<br>
+SCL: 4<br>
+SDA: 6<br>
+RES: 5<br>
+DC: 7<br>
+Releji:<br>
 
-Vsak potrebuje 5V napajanje in 2 povezavi GND.
-Digitalno: Prvi štirje so od 10 do 14
+Vsak potrebuje 5V napajanje in 2 povezavi GND.<br>
+Digitalno: Prvi štirje so od 10 do 14<br>
