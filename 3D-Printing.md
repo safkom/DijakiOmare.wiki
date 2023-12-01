@@ -8,3 +8,6 @@ Password: petonadstropje<br>
 
 Tam daš printat šablone za ključavnice, file je: CE5_prava.gcode<br>
 Samo stisneš gumb print in dela.<br>
+
+
+![Slika za print button](https://raw.githubusercontent.com/safkom/DijakiOmare/main/Capture.PNG)
