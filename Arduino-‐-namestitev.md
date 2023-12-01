@@ -21,3 +21,5 @@ Releji: <br>
 
 Vsak potrebuje 5V napajanje in 2 povezavi GND. <br>
 Digitalno: Prvi štirje so od 10 do 14 <br>
+
+![PCB slika](https://raw.githubusercontent.com/safkom/DijakiOmare/main/PCB.jpg)
